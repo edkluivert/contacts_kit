@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'contacts_kit'
-  s.version          = '0.1.0'
+  s.version          = '0.1.1'
   s.summary          = 'Contacts for DartNative: the Contacts framework over FFI.'
   s.description      = <<-DESC
 Native side of contacts_kit for iOS: the flutter_contacts handlers (CRUD,

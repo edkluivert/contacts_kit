@@ -1,3 +1,9 @@
+## 0.1.1
+
+- Android: results are now turned into JSON on the plugin's worker thread
+  instead of the main thread, so reading a large address book no longer
+  holds up the UI. Replies still reach Dart through the main thread.
+
 ## 0.1.0
 
 - First port of flutter_contacts 2.6.0 to DartNative: `FlutterContacts`

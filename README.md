@@ -25,7 +25,7 @@ fields.
 
 ```yaml
 dependencies:
-  contacts_kit: ^0.1.0
+  contacts_kit: ^0.1.1
 ```
 
 Run `dn pub get`; it adds `ContactsKitFFIBindings.loadSymbols()` to the

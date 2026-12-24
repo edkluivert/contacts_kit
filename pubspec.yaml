@@ -4,7 +4,7 @@ description: >-
   permissions, groups, accounts, native picker/viewer/editor/creator,
   change listeners, vCard, SIM, blocked numbers, ringtones) on the Contacts
   framework and ContactsContract over FFI, with no platform channels.
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/edkluivert/contacts_kit
 topics:
   - dartnative
